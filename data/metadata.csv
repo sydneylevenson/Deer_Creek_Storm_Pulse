@@ -1,0 +1,5 @@
+dataset,source,description,units_or_format,notes
+Deer Creek discharge,USGS station 11383500,Observed discharge at Deer Creek near Vina,m3/s,Used for the observed hydrograph
+Composite precipitation,Processed precipitation record,Hourly precipitation used for storm selection,mm/hr,Used to identify the largest complete event
+Synthetic stream network,ArcGIS Pro DEM processing,Reach geometry and network attributes,meters,Full geodatabase retained locally
+Routing table,RStudio processing,Reach-level and cumulative travel times,hours,Used for modeled pulse arrival
