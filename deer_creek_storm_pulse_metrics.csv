@@ -1,0 +1,2 @@
+watershed,drainage_area_sq_miles,display_start_utc,display_end_utc,peak_precipitation_mm_hr,peak_precipitation_time_utc,peak_discharge_m3s,peak_discharge_time_utc,lag_hours,frame_count,maximum_network_travel_time_hours,time_zone
+Deer Creek Watershed,209,1995-01-08T23:00:00Z,1995-01-11T12:00:00Z,12.7,1995-01-09T23:00:00Z,377.321980945,1995-01-10T12:00:00Z,13,62,11,UTC
